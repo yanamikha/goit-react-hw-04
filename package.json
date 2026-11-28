@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview --base=/goit-react-hw-04/"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.4",
