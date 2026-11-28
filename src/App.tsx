@@ -8,7 +8,7 @@ import ImageModal from './components/ImageModal/ImageModal';
 import Pagination from './components/ReactPaginate/ReactPaginate';
 
 import { getImages } from './services/UnsplashService';
-import type { Image } from './types';
+import type { Image } from './types/Image';
 
 import './App.css';
 

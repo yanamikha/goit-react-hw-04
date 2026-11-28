@@ -1,5 +1,5 @@
 import Modal from 'react-modal';
-import type { Image } from '../../types';
+import type { Image } from '../../types/Image';
 import css from './ImageModal.module.css';
 
 Modal.setAppElement('#root');

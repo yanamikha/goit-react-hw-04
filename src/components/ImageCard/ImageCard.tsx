@@ -1,4 +1,4 @@
-import type { Image } from '../../types';
+import type { Image } from '../../types/Image';
 import css from './ImageCard.module.css';
 
 interface ImageCardProps {

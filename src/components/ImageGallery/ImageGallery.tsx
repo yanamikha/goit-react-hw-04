@@ -1,5 +1,5 @@
 import ImageCard from '../ImageCard/ImageCard';
-import type { Image } from '../../types';
+import type { Image } from '../../types/Image';
 import css from './ImageGallery.module.css';
 
 interface ImageGalleryProps {

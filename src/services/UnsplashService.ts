@@ -1,5 +1,5 @@
 import axios from 'axios';
-import type { UnsplashResponse } from '../types';
+import type { UnsplashResponse } from '../types/UnsplashResponse';
 
 const ACCESS_KEY = import.meta.env.VITE_UNSPLASH_ACCESS_KEY;
 
