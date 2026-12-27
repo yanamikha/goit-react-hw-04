@@ -1,0 +1,49 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgb(15 23 42 / 75%);
+  z-index: 10;
+}
+.modal {
+  position: relative;
+  display: flex;
+  gap: 24px;
+  width: min(760px, 100%);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 24px;
+  border-radius: 12px;
+  outline: none;
+  background: white;
+  color: #0f172a;
+}
+.poster {
+  width: min(36%, 250px);
+  align-self: flex-start;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.details {
+  line-height: 1.6;
+}
+.close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  font-size: 30px;
+  cursor: pointer;
+}
+@media (max-width: 560px) {
+  .modal {
+    flex-direction: column;
+  }
+  .poster {
+    width: min(70%, 240px);
+    align-self: center;
+  }
+}

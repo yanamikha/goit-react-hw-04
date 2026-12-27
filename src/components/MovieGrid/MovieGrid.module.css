@@ -1,0 +1,42 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 24px 18px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.card {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.poster,
+.noPoster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #e2e8f0;
+}
+.noPoster {
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  box-sizing: border-box;
+  color: #475569;
+  text-align: center;
+}
+.title {
+  font-weight: 700;
+}
+.year {
+  color: #64748b;
+}
