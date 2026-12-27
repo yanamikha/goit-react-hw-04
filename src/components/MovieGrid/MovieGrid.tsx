@@ -3,12 +3,12 @@ import css from './MovieGrid.module.css';
 
 interface MovieGridProps {
   movies: Movie[];
-  onMovieSelect: (movie: Movie) => void;
+  onSelect: (movie: Movie) => void;
 }
 
 const posterBaseUrl = 'https://image.tmdb.org/t/p/w342';
 
-export default function MovieGrid({ movies, onMovieSelect }: MovieGridProps) {
+export default function MovieGrid({ movies, onSelect }: MovieGridProps) {
   return (
     <ul className={css.grid}>
       {movies.map(movie => (
@@ -16,7 +16,7 @@ export default function MovieGrid({ movies, onMovieSelect }: MovieGridProps) {
           <button
             className={css.card}
             type="button"
-            onClick={() => onMovieSelect(movie)}
+            onClick={() => onSelect(movie)}
           >
             {movie.poster_path ? (
               <img

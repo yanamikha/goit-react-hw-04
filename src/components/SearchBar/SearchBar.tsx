@@ -1,21 +1,23 @@
-import type { FormEvent } from 'react';
+import toast from 'react-hot-toast';
 import css from './SearchBar.module.css';
 
 interface SearchBarProps {
-  onSearch: (query: string) => void;
+  onSubmit: (query: string) => void;
 }
 
-export default function SearchBar({ onSearch }: SearchBarProps) {
-  const handleSubmit = (event: FormEvent<HTMLFormElement>): void => {
-    event.preventDefault();
-    const formData = new FormData(event.currentTarget);
+export default function SearchBar({ onSubmit }: SearchBarProps) {
+  const handleSubmit = (formData: FormData): void => {
     const query = String(formData.get('query') ?? '').trim();
-    if (query) onSearch(query);
+    if (!query) {
+      toast.error('Please enter a movie title.');
+      return;
+    }
+    onSubmit(query);
   };
 
   return (
     <header className={css.header}>
-      <form className={css.form} onSubmit={handleSubmit}>
+      <form className={css.form} action={handleSubmit}>
         <input
           className={css.input}
           name="query"
