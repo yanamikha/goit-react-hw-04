@@ -8,6 +8,8 @@ import type { Movie } from '../../types/movie';
 import SearchBar from '../SearchBar/SearchBar';
 import MovieGrid from '../MovieGrid/MovieGrid';
 import MovieModal from '../MovieModal/MovieModal';
+import Loader from '../Loader/Loader';
+import ErrorMessage from '../ErrorMessage/ErrorMessage';
 import css from './App.module.css';
 
 type ModuleWithDefault<T> = { default: T };
@@ -42,8 +44,8 @@ export default function App() {
         {!query && (
           <p className={css.message}>Search for a movie to get started.</p>
         )}
-        {isLoading && <p className={css.message}>Loading movies…</p>}
-        {isError && <p className={css.error}>{error.message}</p>}
+        {isLoading && <Loader />}
+        {isError && <ErrorMessage message={error.message} />}
         {data && data.results.length === 0 && (
           <p className={css.message}>No movies found. Try another search.</p>
         )}
