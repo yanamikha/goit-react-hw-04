@@ -74,7 +74,6 @@ export default function App() {
       {selectedMovie && (
         <MovieModal
           movie={selectedMovie}
-          isOpen
           onClose={() => setSelectedMovie(null)}
         />
       )}
